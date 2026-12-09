@@ -1,79 +1,79 @@
 [
   {
     "rank": 1,
-    "title": "沙特买下EA之后，还要拿下Unity？游戏引擎正在成为资本争夺的新战场",
+    "title": "索尼正在告别实体游戏：2027年或成PlayStation光盘生产最后期限",
     "score": 9,
-    "reason": "涉及Unity、EA及沙特公共投资基金等头部企业与资本方，且PC Gamer、IGN、Eurogamer、Kotaku、RPS等多家媒体同时报道，热度2分。潜在私有化属于重大行业并购，涉及游戏引擎控制权、资本集中与产业链影响，深度2分；消息在24小时内集中披露，时效1分。Unity引擎关系到大量游戏开发者与玩家的产品生态，触及行业核心利益，共鸣1分；素材充足，能够从沙特收购EA后的连锁布局、Unity商业困境与引擎市场竞争展开独立分析，适配3分。多家媒体披露并给出约215亿至250亿美元估值，具备明确数据佐证，加1分。",
+    "reason": "涉及索尼这一头部厂商，且IGN、GameSpot、Kotaku、IT之家等多个媒体同时报道，热度2分；事件涉及平台发行战略转型、实体游戏保存与商业模式变化，并有DoesItPlay、Game File等信源披露具体日期，深度2分。消息在24小时内出现，时效1分；它直接触及玩家购买实体版、收藏与游戏保存权益，并可能引发玩家与厂商之间的讨论，共鸣2分；适合游戏读者且有充分材料展开，但仍需进一步核实官方口径，适配2分。",
     "angles": [
-      "从收购EA到争夺Unity：沙特资本为何持续加码游戏产业",
-      "Unity私有化会改变游戏引擎市场的竞争格局吗",
-      "开发者最担心什么：引擎归属变化与商业模式风险"
+      "实体光盘停产将如何影响玩家收藏、二手市场与游戏保存",
+      "索尼为何加速数字化：发行成本、库存风险与平台抽成的商业逻辑",
+      "PS6是否会进一步推动纯数字主机成为默认形态"
     ],
-    "source_link": "https://www.3dmgame.com/news/202611/3959135.html",
-    "source_text": "消息称Unity与沙特公共投资基金等洽谈约250亿美元私有化\n2026-11-06T11:13:55 知情人士称，游戏引擎开发商Unity正在讨论一项可能的私有化交易，潜在买方是包括沙特阿拉伯公共投资",
+    "source_link": "https://www.ithome.com/1/038/974.htm",
+    "source_text": "消息称索尼 PlayStation 确定新游戏光盘订单截止日：2027 年 12 月 1 日\nIT之家 12 月 9 日消息，关于索尼停止生产 PlayStation 游戏光盘的计划，目前出现了新的细",
     "score_breakdown": {
       "热度": 2,
       "深度": 2,
       "时效": 1,
-      "共鸣": 1,
-      "适配": 3
-    }
-  },
-  {
-    "rank": 2,
-    "title": "Switch 2硬件销量下滑，任天堂的第二年危机真的来了？",
-    "score": 9,
-    "reason": "涉及任天堂与Switch 2这一头部平台，Eurogamer、PC Gamer等多家媒体围绕同一份财报报道，且包含销量下滑与预期下调等争议点，热度2分。新闻源于任天堂最新财报，既有硬件销量数据，也涉及涨价、库存与软件销售结构，属于平台经营与战略问题，深度2分；财报在24小时内披露，时效1分。Switch 2价格与销量直接影响玩家购买决策，但新闻对玩家权益的直接冲击有限，共鸣1分；可围绕“硬件遇冷、软件繁荣”和任天堂如何依靠经典重制维持平台周期展开，适配2分。由于涉及明确财报数据与官方预期，具备加分条件。",
-    "angles": [
-      "硬件卖不动、软件却大卖：Switch 2的真实处境",
-      "涨价是否正在透支任天堂新主机的增长空间",
-      "任天堂为何越来越依赖经典IP重制来延长平台生命周期"
-    ],
-    "source_link": "https://www.eurogamer.net/nintendo-switch-2-hardware-decline-software-boom",
-    "source_text": "Nintendo game sales surge thanks to Tomodachi Life: Living the Dream, but Switch 2 hardware suffers ",
-    "score_breakdown": {
-      "热度": 2,
-      "深度": 2,
-      "时效": 1,
-      "共鸣": 1,
+      "共鸣": 2,
       "适配": 2
     }
   },
   {
-    "rank": 3,
-    "title": "BioWare被关闭之后，玩家终于要看到它最后两年发生了什么",
+    "rank": 2,
+    "title": "《GTA6》还没上PC就卖近6000万份：主机独占为何依然能制造历史级销量",
     "score": 9,
-    "reason": "BioWare、Mass Effect和EA均是游戏行业高认知对象，Eurogamer、Kotaku、IGN、RPS等多家媒体同步报道，热度2分。纪录片将呈现工作室被关闭前的最后两年，具备开发内幕与工作室兴衰的挖掘空间，但目前披露细节有限，深度1分；纪录片项目为当日新进展，时效1分。BioWare关闭触及玩家熟悉的经典IP与工作室情怀，也引发玩家对EA经营决策的强烈不满，共鸣2分。该选题兼具行业、开发者与玩家情绪素材，可结合Mass Effect、Dragon Age及EA管理逻辑形成独立文章，适配3分。",
+    "reason": "涉及R星与《GTA》这一现象级IP，且3DM、游民星空等渠道持续报道销量进展，热度2分；报道包含GameDiscoverCo等第三方机构的销量、收入和平台占比估算，可延伸讨论单机大作商业模型与主机生态，深度2分。数据于当天更新，时效1分；销量表现会强化玩家对游戏生命周期和PC版的期待，但对玩家直接权益影响有限，共鸣1分；话题适合游戏媒体，数据充分且能形成独立行业观点，适配3分。",
     "angles": [
-      "一部纪录片，能否还原BioWare走向终点的真实过程",
-      "从《质量效应》到工作室关闭：EA究竟改变了什么",
-      "玩家怀念的不只是IP，而是一个曾经相信长期叙事的开发团队"
+      "《GTA6》如何用主机独占撬动单机游戏的超长销售周期",
+      "PS5占比超过七成：索尼平台生态在超级大作时代的真实收益",
+      "PC版延后是否反而成为R星下一轮销量增长的最大筹码"
     ],
-    "source_link": "https://kotaku.com/massive-effect-bioware-story-documentary-canada-ea-2000754242",
-    "source_text": "A BioWare Documentary Showing The Studio’s Final Years Is Coming In 2027\nMassive Effect: The BioWare",
+    "source_link": "https://www.3dmgame.com/news/202612/3962714.html",
+    "source_text": "第三方估算《GTA6》截至11月底售约5850万份！总收入约50亿美元\n2026-12-09T09:55:36 GameDiscoverCo的西蒙·卡莱斯估算，截至11月底，《GTA6》累计售出约58",
     "score_breakdown": {
       "热度": 2,
-      "深度": 1,
+      "深度": 2,
       "时效": 1,
-      "共鸣": 2,
+      "共鸣": 1,
       "适配": 3
     }
   },
   {
-    "rank": 4,
-    "title": "EA突然把25款老游戏搬回Steam：经典复活背后，是保存文化还是重新变现？",
+    "rank": 3,
+    "title": "《巫师4》拥抱AI但不让它写内容：CDPR如何划定效率与创作的边界",
     "score": 9,
-    "reason": "涉及EA、Ultima、Wing Commander、Road Rash等知名厂商与经典IP，IGN、PC Gamer、4Gamer等多家媒体报道，热度2分。一次性重新发行25款作品，并修复1500多个过场片段，体现大型发行商对经典库、数字发行与游戏保存的重新布局，但行业结构性深度仍有限，深度1分；新闻为当日上线的新进展，时效1分。经典作品回归Steam、GOG，直接回应玩家对老游戏可获得性、DRM与数字版权的关注，同时触发怀旧情绪，共鸣2分。该事件有明确作品数量、平台和修复内容，适合从游戏保存、老IP再利用与EA商业策略展开，适配3分。",
+    "reason": "涉及CD Projekt Red这一知名厂商，热度维度命中头部厂商信号，得1分；公司CFO通过Reuters确认AI将用于提升效率而非直接创作，既有一手管理层表态，也触及游戏行业AI应用和开发流程变革，深度2分，并因明确声明获得1分加分。消息为近期新表态，时效1分；AI是否替代创作者、作品是否失去人工质感是玩家高度敏感的议题，共鸣2分；适合从开发效率、创作伦理和玩家信任展开，但目前公开细节有限，适配2分。",
     "angles": [
-      "EA为什么现在才重新整理自己的PC游戏遗产",
-      "经典游戏回归Steam，玩家得到的是保存还是一次再销售",
-      "从Origin Systems到数字商店：老游戏如何避免真正消失"
+      "游戏公司口中的“AI只提高效率”究竟具体指什么",
+      "从资产制作到测试流程：AI可能如何改变3A游戏开发",
+      "玩家为什么反感AI，以及CDPR需要用什么方式证明创作边界"
     ],
-    "source_link": "https://www.4gamer.net/games/056/G105616/20261106025/",
-    "source_text": "「Ultima」「Wing Commander」など，Origin Systemsの名作を中心とするEAのクラシックPCゲーム25作品がSteamなどで復活。倉庫から発見された貴重な映像マスターも修復",
+    "source_link": "https://www.gamespot.com/articles/witcher-4-dev-is-embracing-ai-for-efficiency-not-creativity-studio-claims/",
+    "source_text": "Witcher 4 Dev Is Embracing AI For Efficiency, Not Creativity, Studio Claims\nThe Witcher 4 studio CD ",
     "score_breakdown": {
-      "热度": 2,
-      "深度": 1,
+      "热度": 1,
+      "深度": 2,
+      "时效": 1,
+      "共鸣": 2,
+      "适配": 2
+    }
+  },
+  {
+    "rank": 4,
+    "title": "Warframe活过14年仍未变质：一款长寿服务型游戏如何守住玩家信任",
+    "score": 9,
+    "reason": "《Warframe》是知名长线运营IP，命中头部游戏信号，热度1分；报道包含对Rebb Ford的访谈，并直接讨论服务型游戏常见的加班、过度承诺、路线图失信和社区关系破裂，属于一手采访与行业模式分析，深度2分。内容为当前围绕游戏运营的最新访谈，时效1分；它直击玩家对氪金、更新质量和厂商信任的核心痛点，共鸣2分；素材足够支撑独立深度稿，也能总结长线运营经验，适配3分。",
+    "angles": [
+      "Warframe为何能避开多数长线服务游戏的“燃尽”结局",
+      "不画大饼、不透支社区信任：服务型游戏运营的反常识经验",
+      "从免费游戏到跨硬件生存，Digital Extremes的长期主义是否可复制"
+    ],
+    "source_link": "https://www.gamespot.com/articles/warframes-rebb-ford-talks-surviving-live-service-challenges-without-turning-into-a-piece-of-shit/",
+    "source_text": "Warframe’s Rebb Ford Talks Surviving Live-Service Challenges Without “Turning Into A Piece Of Shit”\n",
+    "score_breakdown": {
+      "热度": 1,
+      "深度": 2,
       "时效": 1,
       "共鸣": 2,
       "适配": 3
@@ -81,19 +81,19 @@
   },
   {
     "rank": 5,
-    "title": "《GTA6》发售前，盗版真的已经无法避免了吗？Take-Two给出的答案很现实",
+    "title": "Paradox也开始解释AI了：游戏开发正在进入“用了但不敢说”的阶段",
     "score": 8,
-    "reason": "涉及R星、Take-Two和《GTA6》这一现象级IP，PC Gamer、IT之家等多家媒体报道，且话题天然包含盗版、破解与厂商对抗，热度2分。Take-Two管理层讨论了游戏盗版的技术与法律应对，能够延伸到大型游戏发行、联网服务和数字版权保护，但缺少更具体的新政策，深度1分；相关表态在24小时内披露，时效1分。盗版会影响价格、发行方式、离线权益与玩家体验，也容易引发玩家与厂商之间的立场对立，共鸣2分。选题具备明确采访表态和《GTA6》发售节点，但分析空间主要集中在盗版防护与PC版策略，适配2分。",
+    "reason": "事件围绕《十字军之王3》AI争议展开，并涉及Stellaris、《维多利亚3》等多款Paradox作品，争议性带来热度1分；报道集中呈现不同团队对AI写作、辅助开发和内容质量的解释，触及行业规范与创作流程变化，深度2分。该话题是在前一轮争议后的最新回应，时效1分；AI使用透明度、内容质量和玩家是否被告知，直接影响玩家对厂商与作品的信任，共鸣2分；适合做行业观察，但当前主要依赖单一媒体整理，独立报道需补充更多开发者和官方材料，适配2分。",
     "angles": [
-      "为什么《GTA6》的盗版风险，可能比普通单机游戏更复杂",
-      "联网验证、云服务与技术防盗：玩家需要付出什么代价",
-      "Take-Two为何认为游戏比电影和音乐更不容易被盗版重创"
+      "Paradox的AI争议为何比单纯的“内容写得好不好”更严重",
+      "游戏公司应不应该公开AI参与的具体环节和比例",
+      "当玩家购买的是持续更新的内容，AI生成是否改变了产品价值判断"
     ],
-    "source_link": "https://www.ithome.com/1/023/377.htm",
-    "source_text": "Take-Two CEO 称《GTA6》被盗版不可避免，必要时将采取法律与技术手段应对\nIT之家 11 月 6 日消息，《GTA6》将于 2026 年 11 月 19 日正式发售，PS5 主机破解社区",
+    "source_link": "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it",
+    "source_text": "Following Crusader King 3's AI controversy, devs of several other Paradox games like Stellaris, Vict",
     "score_breakdown": {
-      "热度": 2,
-      "深度": 1,
+      "热度": 1,
+      "深度": 2,
       "时效": 1,
       "共鸣": 2,
       "适配": 2
