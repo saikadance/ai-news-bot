@@ -55,31 +55,52 @@ except Exception:
 
 def _save_top5_cache(results: list) -> None:
     """将 Top5 结果序列化到本地文件，供无新文章时复用。"""
-    data = [
-        {
-            "rank": r.rank,
-            "title": r.title,
-            "score": r.score,
-            "reason": r.reason,
-            "angles": r.angles,
-            "source_link": r.source_link,
-            "source_text": r.source_text,
-            "score_breakdown": r.score_breakdown,
-        }
-        for r in results
-    ]
+    payload = {
+        "cached_at": datetime.now(timezone.utc).isoformat(),
+        "items": [
+            {
+                "rank": r.rank,
+                "title": r.title,
+                "score": r.score,
+                "reason": r.reason,
+                "angles": r.angles,
+                "source_link": r.source_link,
+                "source_text": r.source_text,
+                "score_breakdown": r.score_breakdown,
+            }
+            for r in results
+        ],
+    }
     with open(_TOP5_CACHE_FILE, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
+        json.dump(payload, f, ensure_ascii=False, indent=2)
 
 
-def _load_top5_cache() -> list:
-    """加载上次保存的 Top5 缓存，失败时返回空列表。"""
+def _load_top5_cache() -> "tuple[list, str]":
+    """加载上次保存的 Top5 缓存。
+
+    返回 (结果列表, 缓存生成时间 ISO 字符串)；失败时返回 ([], "")。
+    兼容旧格式（纯数组，无时间戳）。
+    """
     if not _TOP5_CACHE_FILE.exists():
-        return []
+        return [], ""
     try:
         with open(_TOP5_CACHE_FILE, "r", encoding="utf-8") as f:
             data = json.load(f)
-        return [
+        if isinstance(data, dict):
+            entries = data.get("items") or []
+            cached_at = str(data.get("cached_at") or "")
+        else:
+            entries = data or []
+            cached_at = ""
+        if not cached_at:
+            # 旧格式无时间戳：退回文件修改时间，避免标注失真
+            try:
+                cached_at = datetime.fromtimestamp(
+                    _TOP5_CACHE_FILE.stat().st_mtime, tz=timezone.utc
+                ).isoformat()
+            except Exception:
+                cached_at = ""
+        results = [
             llm_analyzer.TopicResult(
                 rank=d["rank"],
                 title=d["title"],
@@ -90,11 +111,12 @@ def _load_top5_cache() -> list:
                 source_text=d.get("source_text", ""),
                 score_breakdown=d.get("score_breakdown", {}),
             )
-            for d in data
+            for d in entries
         ]
+        return results, cached_at
     except Exception as e:
         logger.warning("加载 Top5 缓存失败：%s", e)
-        return []
+        return [], ""
 
 
 def _now_local() -> datetime:
@@ -143,16 +165,21 @@ def _push_reports(
     *,
     push_feishu: bool = True,
     push_slack: bool = True,
+    results_note: str = "",
 ) -> bool:
     """按目标渠道发送报告，便于测试时单独关闭 Slack。"""
     sent_any = False
     if push_feishu:
-        sent_any = feishu_sender.send_report(results, date_str, news_count, report_url) or sent_any
+        sent_any = feishu_sender.send_report(
+            results, date_str, news_count, report_url, results_note=results_note
+        ) or sent_any
     else:
         logger.info("已跳过飞书推送")
 
     if push_slack:
-        sent_any = slack_sender.send_report(results, date_str, news_count, report_url) or sent_any
+        sent_any = slack_sender.send_report(
+            results, date_str, news_count, report_url, results_note=results_note
+        ) or sent_any
     else:
         logger.info("已跳过 Slack 推送")
     return sent_any
@@ -189,10 +216,14 @@ def run_once(
 
     # 3. 从分析缓存恢复历史文章列表，与 RSS 合并成完整文章集
     acache = analysis_cache.load()
+    acache, dropped = analysis_cache.prune(acache)
+    if dropped:
+        logger.info("清理过期分析缓存 %d 条（超出 %d 天保留窗口）", dropped, analysis_cache.KEEP_DAYS)
+        analysis_cache.save(acache)
     cached_items = analysis_cache.get_cached_news_items(acache)
     favorite_items = analysis_cache.load_favorite_news_items()
-    logger.info("??????? %d ?????", len(cached_items))
-    logger.info("??????? %d ?????", len(favorite_items))
+    logger.info("历史缓存文章 %d 条", len(cached_items))
+    logger.info("收藏文章 %d 条", len(favorite_items))
 
     # all_items = ???? + ?????? + ?? RSS ??
     cached_and_favorites = analysis_cache.merge_items(cached_items, favorite_items)
@@ -208,6 +239,7 @@ def run_once(
 
     # 4. Top5 精选：把今日新增文章标题一次性打包发给 LLM（只有 1 次 LLM 调用）
     results: list = []
+    results_note = ""  # 降级复用缓存时标注缓存日期，避免“坏了看不出来”
     if new_items:
         news_text = news_fetcher.format_for_llm(new_items)
         link_map = {i + 1: item.permalink for i, item in enumerate(new_items)}
@@ -221,20 +253,25 @@ def run_once(
                 _save_top5_cache(results)
         except Exception as e:
             logger.error("LLM Top5 分析失败：%s", e)
-            # LLM 不可用（API Key 过期 / 模型失效等）时降级复用上次缓存，
-            # 避免 Slack/飞书的「AI 精选」区块整个消失。
-            results = _load_top5_cache()
+            # LLM 不可用（API Key 过期 / 网关变更等）时降级复用上次缓存，
+            # 避免 Slack/飞书的「AI 精选」区块整个消失，同时在推送里标注缓存日期。
+            results, cached_at = _load_top5_cache()
             if results:
+                results_note = f"缓存自 {cached_at[:10]}" if cached_at else "沿用旧缓存"
                 logger.warning(
-                    "LLM 暂不可用，复用上次 Top5 缓存（%d 条），AI 精选为旧内容", len(results)
+                    "LLM 暂不可用，复用上次 Top5 缓存（%d 条，%s），AI 精选为旧内容",
+                    len(results),
+                    results_note,
                 )
             else:
                 logger.warning("LLM 不可用且无 Top5 缓存，AI 精选将为空")
     else:
         logger.info("今日无新增文章，从缓存恢复上次 Top5")
-        results = _load_top5_cache()
+        results, cached_at = _load_top5_cache()
         if results:
             logger.info("复用上次 Top5 缓存（%d 条）", len(results))
+            if cached_at and cached_at[:10] != local_day:
+                results_note = f"缓存自 {cached_at[:10]}"
 
     # 5. 单篇预分析已永久关闭——HTML 页面改为点击按钮实时调用 Render API
     article_analyses = analysis_cache.to_index_map(all_items, acache, {})
@@ -242,7 +279,9 @@ def run_once(
     # 6. 热点聚类、社交热搜均已关闭
 
     # 7. 生成本地 HTML 汇总页（用完整 all_items）
-    html_path = _generate_html(all_items, date_str, article_analyses, results=results)
+    html_path = _generate_html(
+        all_items, date_str, article_analyses, results=results, results_note=results_note
+    )
     logger.info("本地新闻汇总页已生成：%s（共 %d 篇文章）", html_path, len(all_items))
 
     # 9. 根据 SHARE_MODE 生成可共享链接
@@ -267,6 +306,7 @@ def run_once(
         report_url,
         push_feishu=push_feishu,
         push_slack=push_slack,
+        results_note=results_note,
     )
     if sent_any:
         _mark_pushed_today(
@@ -637,6 +677,7 @@ def _generate_html(
     date_str: str,
     article_analyses: "dict | None" = None,
     results: "list | None" = None,
+    results_note: str = "",
 ) -> str:
     """生成本地 HTML 汇总页（Top5 精选 + 按来源分栏新闻列表）。"""
     from collections import defaultdict
@@ -661,6 +702,9 @@ def _generate_html(
         by_source[item.source or "其他"].append(item)
 
     # ── ① Top5 选题卡片 ───────────────────────────────────
+    pick_note_html = (
+        f'<span class="pick-note">⚠️ {html_lib.escape(results_note)}</span>' if results_note else ""
+    )
     picks_html = ""
     for r in results:
         angles = "".join(f"<li>{a}</li>" for a in r.angles)
@@ -777,6 +821,7 @@ h2 {{ color: #555; margin-top: 36px; }}
 .pick-star:hover {{ color:#f9a825; }}
 .pick-star.starred {{ color:#f9a825; }}
 .score {{ background: #1a73e8; color: white; padding: 2px 8px; border-radius: 12px; font-size: 13px; }}
+.pick-note {{ display:inline-block; margin-left:8px; padding:2px 8px; border-radius:12px; background:#fff4e5; color:#b45309; border:1px solid #f0c088; font-size:12px; font-weight:600; vertical-align:middle; }}
 .pick p {{ margin: 6px 0; font-size: 13px; line-height: 1.6; }}
 .pick ul {{ margin: 6px 0 10px 18px; font-size: 13px; line-height: 1.7; }}
 .orig-link {{ font-size: 12px; color: #1a73e8; text-decoration: none; }}
@@ -922,7 +967,7 @@ td {{ padding: 7px 10px; border-bottom: 1px solid #f0f0f0; vertical-align: top; 
 
 {kol_section_html}
 
-<h2>📌 AI 精选 Top {len(results)} 选题</h2>
+<h2>📌 AI 精选 Top {len(results)} 选题{pick_note_html}</h2>
 {picks_html}
 
 <h2>📰 全部新闻（按来源分节）</h2>

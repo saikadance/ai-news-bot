@@ -80,13 +80,45 @@ def save_batch(news_items: list, index_map: dict[int, object], existing_cache: d
     return pruned
 
 
+def _fresh_cutoff_iso() -> str:
+    return (datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)).isoformat()
+
+
+def prune(cache: dict[str, dict]) -> tuple[dict[str, dict], int]:
+    """丢弃超出 KEEP_DAYS 的历史记录（收藏项保留），返回 (清理后的缓存, 删除条数)。"""
+    if KEEP_DAYS <= 0:
+        return cache, 0
+    favorite_urls = _get_favorite_links()
+    cutoff_iso = _fresh_cutoff_iso()
+    pruned = {
+        url: rec
+        for url, rec in cache.items()
+        if url in favorite_urls or str(rec.get("_cached_at", "1970-01-01")) >= cutoff_iso
+    }
+    return pruned, len(cache) - len(pruned)
+
+
+def save(cache: dict[str, dict]) -> None:
+    """把缓存写回磁盘（清理历史记录后调用）。"""
+    try:
+        with open(_CACHE_FILE, "w", encoding="utf-8") as f:
+            json.dump(cache, f, ensure_ascii=False, indent=2)
+        logger.info("分析缓存已写入：共 %d 条记录", len(cache))
+    except Exception as e:
+        logger.warning("分析缓存写入失败：%s", e)
+
+
 def get_cached_news_items(cache: dict[str, dict]) -> list:
     from news_fetcher import NewsItem
 
+    cutoff_iso = _fresh_cutoff_iso() if KEEP_DAYS > 0 else ""
     items = []
     for url, rec in cache.items():
         title = rec.get("_title", "")
         if not title:
+            continue
+        # 超出保留窗口的历史记录不再进入今日报表
+        if cutoff_iso and str(rec.get("_cached_at", "1970-01-01")) < cutoff_iso:
             continue
         items.append(
             NewsItem(

@@ -30,22 +30,31 @@ def send_report(
     date_str: str,
     news_count: int,
     html_path: str = "",
+    results_note: str = "",
 ) -> bool:
     """发送选题报告到飞书。返回 True 表示发送成功。"""
     html_path = share_url_helper.resolve_public_report_url(
         html_path, cache_bust=date_str[:10].replace("-", "")
     )
-    card = _build_card(results, date_str, news_count, html_path)
+    card = _build_card(results, date_str, news_count, html_path, results_note=results_note)
     return _post({"msg_type": "interactive", "card": card})
 
 
 # ── 卡片构建 ────────────────────────────────────────────────────────────────
 
 
-def _build_card(results: list, date_str: str, news_count: int, html_path: str = "") -> dict:
+def _build_card(
+    results: list,
+    date_str: str,
+    news_count: int,
+    html_path: str = "",
+    results_note: str = "",
+) -> dict:
     elements: list[dict] = []
 
     top_str = f"，AI 精选 **Top {len(results)}** 选题" if results else ""
+    if top_str and results_note:
+        top_str += f"（⚠️ {results_note}）"
     elements.append({
         "tag": "div",
         "text": {

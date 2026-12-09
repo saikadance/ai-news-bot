@@ -15,6 +15,7 @@ def send_report(
     date_str: str,
     news_count: int,
     html_path: str = "",
+    results_note: str = "",
 ) -> bool:
     webhook_url = config.SLACK_WEBHOOK_URL
     if not webhook_url:
@@ -26,8 +27,8 @@ def send_report(
     )
 
     payload = {
-        "text": _build_fallback_text(results, date_str, news_count, html_path),
-        "blocks": _build_blocks(results, date_str, news_count, html_path),
+        "text": _build_fallback_text(results, date_str, news_count, html_path, results_note),
+        "blocks": _build_blocks(results, date_str, news_count, html_path, results_note),
     }
 
     try:
@@ -45,10 +46,14 @@ def _build_fallback_text(
     date_str: str,
     news_count: int,
     html_path: str = "",
+    results_note: str = "",
 ) -> str:
     parts = [f"游戏选题日报 {date_str}", f"今日新增 {news_count} 条新闻"]
     if results:
-        parts.append(f"AI 精选 Top {len(results)}")
+        top = f"AI 精选 Top {len(results)}"
+        if results_note:
+            top += f"（{results_note}）"
+        parts.append(top)
         parts.extend(f"{r.rank}. {r.title}" for r in results[:5])
     if html_path:
         parts.append(html_path)
@@ -60,6 +65,7 @@ def _build_blocks(
     date_str: str,
     news_count: int,
     html_path: str = "",
+    results_note: str = "",
 ) -> list[dict]:
     blocks: list[dict] = [
         {
@@ -77,12 +83,15 @@ def _build_blocks(
 
     if results:
         blocks.append({"type": "divider"})
+        heading = f"*AI 精选 Top {len(results)}*"
+        if results_note:
+            heading += f"　⚠️ _{results_note}_"
         blocks.append(
             {
                 "type": "section",
                 "text": {
                     "type": "mrkdwn",
-                    "text": f"*AI 精选 Top {len(results)}*",
+                    "text": heading,
                 },
             }
         )
