@@ -1,38 +1,18 @@
 {
-  "cached_at": "2026-12-09T17:30:17.505822+00:00",
+  "cached_at": "2026-12-10T19:02:24.491670+00:00",
   "items": [
     {
       "rank": 1,
-      "title": "索尼或将在2027年终结实体盘：PlayStation全面转向数字发行的前夜",
-      "score": 8,
-      "reason": "涉及索尼这一头部厂商，且消息直接关系到PlayStation实体游戏发行政策，符合“知名厂商+玩家核心权益”信号，热度2分、共鸣2分。该事件触及实体盘供应链、收藏价值、二手市场与数字平台控制权等结构性行业变化，内容深度2分；属于24小时内的新披露，时效1分；适合从实体游戏消亡与玩家选择权角度展开，适配3分。由于目前主要来自单一媒体报道且缺少索尼官方确认，扣1分，最终8分。",
+      "title": "腾讯再投4.48亿欧元，育碧为何把《刺客信条》与《彩虹六号》的未来交给了Vantage Studios？",
+      "score": 9,
+      "reason": "涉及育碧、腾讯及《刺客信条》《彩虹六号》《孤岛惊魂》等头部IP，且Eurogamer、Kotaku、RPS多家媒体同时报道，热度2分；追加投资与子公司控制权变化属于重大资本和战略事件，并涉及育碧裁员与经营困境，深度2分。事件为24小时内的新进展，时效1分；虽然玩家权益影响较为间接，共鸣1分，但具备行业格局、IP控制权与育碧自救逻辑等多个独立写作角度，适配3分。",
       "angles": [
-        "实体盘退出后，玩家的收藏权、转售权和离线游玩权将如何变化",
-        "索尼为何可能加速数字化：生产成本、库存风险与平台分成逻辑",
-        "PlayStation实体发行收缩是否会影响零售商、独立发行商与亚洲市场"
+        "腾讯获得更多Vantage Studios控制权，育碧核心IP是否正在被逐步拆分",
+        "育碧连续融资与大规模裁员背后的经营困局",
+        "《刺客信条》《彩虹六号》未来的内容方向与商业化风险"
       ],
-      "source_link": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
-      "source_text": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away\nSo",
-      "score_breakdown": {
-        "热度": 2,
-        "深度": 2,
-        "时效": 1,
-        "共鸣": 2,
-        "适配": 3
-      }
-    },
-    {
-      "rank": 2,
-      "title": "550亿美元收购EA之后，沙特还要把它并入Savvy：游戏巨头正在变成国家级资产",
-      "score": 8,
-      "reason": "涉及EA、沙特公共投资基金与Savvy Games Group等头部游戏企业和资本主体，且Eurogamer与3DM均报道同一进展，热度2分。潜在合并属于大型资本整合与行业战略重组，能够深挖沙特游戏投资版图、EA管理权和全球发行格局，深度2分；消息为当日新进展，时效1分。它对玩家的直接权益影响尚不明确，因此共鸣1分；但具备完整的商业与产业分析空间，适配3分。由于核心信息来自《金融时报》援引匿名人士，缺乏官方确认，扣1分，最终8分。",
-      "angles": [
-        "EA与Savvy合并后，沙特可能如何影响EA的IP、赛事和发行战略",
-        "从收购到整合：沙特为何不满足于持有EA，而要建立统一游戏集团",
-        "国家资本进入游戏业，对欧美监管、员工与玩家意味着什么"
-      ],
-      "source_link": "https://www.3dmgame.com/news/202612/3962797.html",
-      "source_text": "消息称沙特拟将EA并入旗下公司Savvy Games Group\n2026-12-09T20:35:21 此前，沙特阿拉伯公共投资基金（PIF）、银湖资本和Affinity Partners以550亿",
+      "source_link": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
+      "source_text": "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls ",
       "score_breakdown": {
         "热度": 2,
         "深度": 2,
@@ -42,17 +22,37 @@
       }
     },
     {
-      "rank": 3,
-      "title": "《不义联盟3》还没公布就被泄露：蝙蝠侠、超人与蝙蝠女侠提前现身TGA前夜",
+      "rank": 2,
+      "title": "沉寂多年的《星球大战：旧共和国武士重制版》突然泄露：这次真的要回来了？",
       "score": 9,
-      "reason": "涉及DC超级英雄、NetherRealm与《不义联盟》这一知名IP，并被IGN、Kotaku、RPS、3DM等多个媒体集中报道，同时具备TGA前夕泄露和官方发布会悬念等传播信号，热度2分。泄露内容提供了新角色、视觉风格和可能的玩法线索，但尚未形成明确行业结构性议题，深度1分；事件发生在TGA前夕，时效1分。经典角色回归和玩家对系列续作的期待直接构成情绪触点，共鸣2分；素材足以做爆料核验、系列回顾与发布会前瞻，适配3分。",
+      "reason": "《星球大战》与《旧共和国武士》均是高知名度IP，微软商店页面泄露后被IGN、Eurogamer、RPS、GameSpot等多家媒体集中报道，热度2分；项目经历开发团队更换、索尼退出与长期沉寂，具备开发内幕和项目生死线索，深度1分。泄露发生在TGA前夕，时效1分；经典作品重启直接触及玩家期待，并引发对项目质量与发行平台的讨论，共鸣2分；素材包括预告片、截图、开发历程及Game Pass信息，适配3分。",
       "angles": [
-        "从泄露截图分析《不义联盟3》的角色阵容与视觉风格变化",
-        "TGA前集中泄露为何频发：游戏发布会保密机制正在失效吗",
-        "《不义联盟3》能否借DC电影宇宙热度重振超级英雄格斗游戏"
+        "从Aspyr转交Saber Interactive，梳理重制版多年沉浮史",
+        "泄露画面释放了哪些信号：是成功复活还是又一次过度期待",
+        "微软突然介入与Game Pass首发，索尼原定发行计划发生了什么变化"
       ],
-      "source_link": "https://www.3dmgame.com/news/202612/3962756.html",
-      "source_text": "疑似《不义联盟3》海报和截图流出 海报呈现蝙蝠侠与超人对峙\n2026-12-09T14:20:40 The Game Awards 2026颁奖典礼前夕，网名为Intercelluar的爆料者公开了超",
+      "source_link": "https://www.3dmgame.com/news/202612/3962912.html",
+      "source_text": "《星球大战：旧共和国武士 重制版》Xbox版泄露\n2026-12-10T20:07:05 沉寂已久的《星球大战：旧共和国武士 重制版》微软商店页面出现，确认为Game Pass首发游戏，该游戏很可能将",
+      "score_breakdown": {
+        "热度": 2,
+        "深度": 1,
+        "时效": 1,
+        "共鸣": 2,
+        "适配": 3
+      }
+    },
+    {
+      "rank": 3,
+      "title": "《GTA6》线上模式最早要等到2027年夏天：R星为何不再复制前作的快速上线路线？",
+      "score": 9,
+      "reason": "涉及R星与《GTA6》这一现象级IP，且Kotaku、Eurogamer、IGN、RPS、GameSpot等多家媒体围绕同一消息报道，热度2分；消息来自多名消息人士，能够深入讨论线上模式开发周期、主机与PC版本节奏及《GTA Online》的运营压力，深度1分。该报道属于24小时内的新进展，时效1分；线上模式直接关系玩家等待时间与后续服务内容，并会引发玩家与厂商之间的预期冲突，共鸣2分；既能做新闻解读，也能展开商业模式和开发策略分析，适配3分。",
+      "angles": [
+        "R星为何放弃《GTA5》和《荒野大镖客2》的快速线上化路线",
+        "更晚的线上模式是否意味着首发内容规模更大、稳定性要求更高",
+        "PC版、主机版与线上模式的发行顺序会如何影响玩家生态"
+      ],
+      "source_link": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+      "source_text": "Sources: Grand Theft Auto 6′s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later\nThe next ",
       "score_breakdown": {
         "热度": 2,
         "深度": 1,
@@ -63,19 +63,19 @@
     },
     {
       "rank": 4,
-      "title": "Switch 2的画面为什么更稳？任天堂自研NDSR升频技术或已揭开答案",
+      "title": "《赛马娘》等5款游戏紧急迁移AWS：Cygames数据泄露事件会如何收场？",
       "score": 9,
-      "reason": "涉及任天堂与Switch 2这一头部平台，且3DM与Eurogamer均报道同一技术报告，热度2分。NDSR被描述为结合SMAA抗锯齿、神经网络放大与GPU Tensor Core的自研方案，既有开发者数据挖掘，也涉及主机图像技术趋势，深度2分；属于当日首次披露，时效1分。技术将影响玩家对画质、性能和移植质量的判断，但目前对具体游戏体验的直接影响仍待验证，共鸣1分；适合从主机硬件、任天堂技术路线和画质竞争角度成稿，适配3分。",
+      "reason": "事件涉及Cygames旗下5款游戏，并由4Gamer与3DM等多家媒体报道，内容同时包含未经授权访问、数据泄露和服务器迁移，热度2分；官方确认部分游戏使用数据泄露并调整基础设施，具备网络安全事故与长期运营风险的行业讨论价值，深度1分。事件正在24小时内持续发展，时效1分；服务中断和个人数据安全直接触及玩家核心利益，共鸣1分。该事件拥有官方声明、恢复时间表和AWS迁移方案等充分素材，适合从手游长线运营与数据安全角度独立成稿，适配3分。",
       "angles": [
-        "NDSR与DLSS、FSR等主流升频技术的思路差异",
-        "任天堂为何选择自研空间升频，而不是直接采用第三方方案",
-        "Switch 2的画质提升究竟来自硬件性能，还是来自软件优化"
+        "从紧急迁移AWS看大型手游如何应对服务器安全事故",
+        "哪些玩家数据可能受到影响，游戏公司应如何进行风险沟通",
+        "长时间停服对《赛马娘》等运营型游戏的玩家留存和补偿意味着什么"
       ],
-      "source_link": "https://www.3dmgame.com/news/202612/3962746.html",
-      "source_text": "报告称任天堂为Switch 2自研NDSR图像升频技术，涉及游戏应用\n2026-12-09T13:45:05 软件开发者、任天堂数据挖掘者OatmealDome发布了一份新报告，似乎揭开了任天堂为Sw",
+      "source_link": "https://www.3dmgame.com/news/202612/3962890.html",
+      "source_text": "Cygames确认游戏使用数据泄露，《赛马娘》力争12月23日复服\n2026-12-10T14:49:57 Cygames在官方X账号上宣布，将把《赛马娘》的运行环境迁移到AWS（Amazon Web",
       "score_breakdown": {
         "热度": 2,
-        "深度": 2,
+        "深度": 1,
         "时效": 1,
         "共鸣": 1,
         "适配": 3
@@ -83,16 +83,16 @@
     },
     {
       "rank": 5,
-      "title": "Steam反垄断案终于走上陪审团审判：Valve的抽成与平台规则将被重新审视",
+      "title": "撤下试玩版是为了防AI抄袭，却在两天内冲上Steam榜首：《酒鬼女神的酒诡》为何爆火？",
       "score": 9,
-      "reason": "事件直接涉及Valve与Steam这一全球最大PC游戏平台，且RPS与PC Gamer等多家媒体报道案件即将进入陪审团审判，热度2分。案件围绕Steam涉嫌垄断、平台抽成和发行规则展开，属于持续多年的结构性行业诉讼，深度2分；从诉讼进入新阶段来看，时效1分。判决可能影响游戏价格、开发者分成与玩家购买渠道，但短期内尚未产生直接权益变化，共鸣1分；具备平台经济、独立开发者生存和数字商店竞争的独立写作空间，适配3分。",
+      "reason": "游戏因撤下试玩版防范AI仿制而引发争议，并被Kotaku、PCGamer、3DM等多家媒体报道，同时取得百万销量和12.8万峰值在线，热度2分；销量数据与AI内容盗用风险分别对应独立开发者生存和生成式AI冲击创作行业两大趋势，深度2分。成绩发生在发售后数日内，时效1分；开发者与AI抄袭之间的矛盾触及玩家对原创内容和试玩权益的讨论，共鸣1分。该案例兼具商业结果、平台传播和开发者策略变化，适合形成区别于普通销量稿的行业分析，适配3分。",
       "angles": [
-        "Steam反垄断案可能改变哪些平台抽成与定价规则",
-        "从Epic商店到Wolfire诉讼：Steam的生态优势是否已经构成垄断",
-        "如果Valve败诉，玩家、独立开发者和其他数字商店会得到什么"
+        "撤下试玩版真的会伤害销量吗，这款游戏为何反而获得病毒式传播",
+        "独立开发者如何防止AI抓取试玩内容，又不牺牲玩家信任",
+        "从百万销量与12.8万在线，看Steam小体量游戏的爆款路径"
       ],
-      "source_link": "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
-      "source_text": "After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam mono",
+      "source_link": "https://kotaku.com/drunken-goddess-reflux-sells-million-copies-cancel-free-demo-ai-concerns-2001006806",
+      "source_text": "Drunken Goddess Reflux Sells A Million Copies In A Day After Canceling Its Demo Over AI Concerns\nThe",
       "score_breakdown": {
         "热度": 2,
         "深度": 2,
