@@ -1,18 +1,18 @@
 {
-  "cached_at": "2026-12-13T18:38:31.113367+00:00",
+  "cached_at": "2026-12-14T20:12:34.003069+00:00",
   "items": [
     {
       "rank": 1,
-      "title": "EVE Online数据泄露：玩家现实身份曝光，虚拟间谍网络也可能被彻底掀开",
+      "title": "AI已经开始“偷走”游戏创意：从《GTA6》非官方移植，看开发者为何不敢公开试玩版",
       "score": 9,
-      "reason": "EVE Online数据泄露已被PC Gamer、Eurogamer、Polygon等多家媒体报道，且涉及真实姓名与游戏角色关联，命中“多媒体报道+隐私争议”信号，热度2分。事件不仅是账号安全问题，还可能破坏EVE独特的间谍、卧底与公会关系网络，具备数据安全和线上社会生态两层深度；消息为近期确认，时效1分。玩家现实身份、账号信息和长期经营的游戏资产受到影响，命中核心权益与玩家情绪触点，共鸣2分；但EVE受众相对垂直，适配2分。",
+      "reason": "涉及《GTA6》这一头部IP，且[4]与[39]等多条新闻共同指向AI非官方移植和模仿作品扩散，热度2分。事件同时触及AI对游戏开发、试玩宣传和知识产权保护的结构性影响，并引发开发者与玩家之间的利益冲突，深度2分、共鸣2分；为24小时内的新讨论，时效1分。素材可展开为行业趋势分析，但部分信息仍需进一步核实，因此适配2分。",
       "angles": [
-        "真实姓名泄露会如何改变EVE Online的间谍与公会政治",
-        "MMO账号数据泄露为何不只是改密码那么简单",
-        "厂商应如何处理虚拟身份与现实身份的绑定风险"
+        "AI生成与逆向工程如何改变游戏试玩和营销逻辑",
+        "独立开发者为何开始担心公开Demo会反向训练模仿作品",
+        "《GTA6》非官方PC移植背后的技术、版权与平台治理问题"
       ],
-      "source_link": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
-      "source_text": "EVE Online suffers data breach with player identities compromised, and the community worries this ma",
+      "source_link": "https://www.4gamer.net/games/036/G003691/20261211102/",
+      "source_text": "Access Accepted第882回：AIによる模倣作品の台頭で変わるゲームの売り込み方\nAIを使った「グランド・セフト・オートVI」の非公式PC移植が相次いでいる。インディーゲームの開発現場でも",
       "score_breakdown": {
         "热度": 2,
         "深度": 2,
@@ -23,16 +23,16 @@
     },
     {
       "rank": 2,
-      "title": "CD Projekt拥抱AI，却坚持“游戏体验仍由人创造”：开发工具革命的边界在哪里？",
+      "title": "任天堂终于开始清理“电子垃圾”：Switch 2商店将如何对付换皮和低质复制品",
       "score": 9,
-      "reason": "事件涉及《巫师》《赛博朋克2077》开发商CD Projekt这一头部厂商，同时正面回应了游戏行业最具争议的AI应用问题，热度2分。公司一方面开发AI辅助工具，另一方面强调玩家体验仍由人创造，直接触及开发流程、创作者劳动与行业转型，内容深度2分。消息属于近期厂商表态，时效1分；AI是否会替代美术、编剧和程序员也会引发玩家与开发者的广泛讨论，共鸣2分。该题材适合从“AI提高效率”与“AI替代创作”的矛盾切入，但目前缺少更多内部数据，适配2分。",
+      "reason": "涉及任天堂及Switch、Switch 2两大平台，且[171]、[181]、[185]多家媒体同时报道新规，热度2分。新指南属于平台内容治理和商业规则调整，直接回应商店被低质换皮游戏污染的行业趋势，深度2分；既关系玩家购买体验，也可能影响开发者上架权益和平台生态，受众共鸣2分。消息已确认规则真实性并将在2027年生效，时效1分，具备政策解读和平台生态分析空间，适配2分。",
       "angles": [
-        "CD Projekt的“人类创作承诺”究竟是价值宣言还是公关策略",
-        "AI在游戏开发中最可能先替代哪些岗位",
-        "玩家真的能区分AI辅助内容与纯人工创作吗"
+        "任天堂为何在Switch 2时代加码治理eShop内容",
+        "如何界定“低质游戏”“复制品”与正常类型模仿",
+        "平台清理垃圾游戏后，独立开发者会得到保护还是增加审核压力"
       ],
-      "source_link": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
-      "source_text": "CD Projekt says everything you experience in its games will continue to be 'created by people,' thou",
+      "source_link": "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
+      "source_text": "Nintendo's updated guidelines seemingly aim to tackle low-effort shovelware and copycat games on the",
       "score_breakdown": {
         "热度": 2,
         "深度": 2,
@@ -43,16 +43,36 @@
     },
     {
       "rank": 3,
-      "title": "PC玩家提前通关《GTA6》：非官方移植正在逼近主机独占的底线",
+      "title": "《流放之路2》免费正式版冲上近百万在线：它正在成为《暗黑》之外的新核心ARPG",
       "score": 9,
-      "reason": "事件围绕R星与《GTA6》展开，并已有非官方移植运行和Take-Two向Cloudflare投诉等连续报道，命中头部IP、多来源与版权冲突信号，热度2分。它同时涉及主机独占策略、逆向工程、模拟器技术、DMCA维权和PC版商业节奏，具备明显行业深度，深度2分。相关进展发生在游戏发售后不久，时效1分。PC玩家对官方PC版等待、非法移植的可玩性以及厂商封禁行为都高度敏感，形成“玩家诉求 vs 厂商版权保护”的冲突，共鸣2分；但部分技术细节和移植真实性仍需核实，适配2分。",
+      "reason": "《流放之路2》属于知名ARPG IP，且[80]与[115]分别从海外媒体和国内媒体报道其全平台同时在线接近百万，热度2分。95.8万全平台峰值、68.2万Steam峰值等明确数据构成官方成绩佐证，额外加1分；正式版免费模式、内容完整度和玩家涌入也直接触及玩家对长期运营与游戏价值的关注，共鸣2分。事件发生在正式版上线后的24小时内，时效1分，适合讨论其商业模式和市场竞争，但行业结构深度相对有限，深度1分、适配2分。",
       "angles": [
-        "非官方移植为何能在官方PC版缺席时快速追上进度",
-        "Take-Two打击移植项目是在保护商业窗口，还是在制造玩家反弹",
-        "《GTA6》主机独占周期与PC玩家权益之间的长期矛盾"
+        "免费正式版为何让《流放之路2》迎来爆发式增长",
+        "近百万在线对暴雪《暗黑破坏神》及传统ARPG市场意味着什么",
+        "完整六章战役与持续更新能否把首发热度转化为长期留存"
       ],
-      "source_link": "https://www.3dmgame.com/news/202612/3963162.html",
-      "source_text": "消息称Take-Two就《GTA6》非官方PC移植向Cloudflare投诉\n2026-12-13T15:46:27 有些玩家已经快在PC上打完《GTA6》的剧情战役了，还有些人甚至已经通关。与此同时",
+      "source_link": "https://www.3dmgame.com/news/202612/3963260.html",
+      "source_text": "《流放之路2》打破记录 全平台同时在线接近100万人\n2026-12-14T20:25:39 自12月12日在主机和PC平台上线1.0版本后，《流放之路2》通过免费游玩迅速吸引了大量玩家。官推在今日（",
+      "score_breakdown": {
+        "热度": 2,
+        "深度": 1,
+        "时效": 1,
+        "共鸣": 2,
+        "适配": 2
+      }
+    },
+    {
+      "rank": 4,
+      "title": "玩家只解锁了一个成就，却被Xbox AI判成违规：自动化审核为何开始伤害正常用户",
+      "score": 9,
+      "reason": "事件同时涉及Xbox、微软AI审核系统和《GTA6》，并由[46]、[74]等多家媒体报道，且包含误封、举报滥用与官方回应，热度2分。它不仅是单一账号事故，还涉及平台自动执法、用户申诉和AI治理责任等结构性问题，深度2分；账号权益被直接剥夺，并形成玩家对平台审核机制的不信任，共鸣2分。消息处于官方承认后的即时进展阶段，时效1分，具备案例复盘和平台责任分析价值，适配2分。",
+      "angles": [
+        "一个带脏话的《GTA6》成就为何能触发Xbox账号封禁",
+        "AI审核面对恶意集中举报时，为什么会把正常玩家当成违规者",
+        "平台自动执法的误伤成本应由玩家、举报者还是微软承担"
+      ],
+      "source_link": "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
+      "source_text": "Microsoft Issues Statement After AI Moderation Incorrectly Banned Xbox Users for Unlocking Profanity",
       "score_breakdown": {
         "热度": 2,
         "深度": 2,
@@ -62,42 +82,22 @@
       }
     },
     {
-      "rank": 4,
-      "title": "《巫师4》不到24小时破百万愿望单：CDPR能否把预告热度变成下一场信任重建？",
-      "score": 9,
-      "reason": "《巫师》是全球知名IP，百万愿望单数据还被3DM、4Gamer、Eurogamer等多家媒体同步报道，命中头部IP与多来源传播信号，热度2分。百万愿望单提供了明确的市场热度数据，但新闻本身主要是里程碑披露，结构性行业深度有限，深度1分。数据在TGA预告公开后不到24小时内产生，时效1分。玩家既期待希里主角线，也担忧《赛博朋克2077》首发质量和虚幻引擎5表现，兼具情怀期待、预购谨慎与玩家信任议题，共鸣2分。题材素材充足，可从愿望单含金量、预购心理和CDPR转型展开独立分析，适配3分。",
-      "angles": [
-        "百万愿望单究竟代表真实购买意愿，还是预告片带来的即时兴奋",
-        "从《赛博朋克2077》首发争议看玩家为何不再轻易预购",
-        "CDPR转向虚幻引擎5后，如何兑现《巫师4》的技术承诺"
-      ],
-      "source_link": "https://www.3dmgame.com/news/202612/3963127.html",
-      "source_text": "《巫师4》在2026年游戏大奖期间上架，不到24小时获100万愿望单\n2026-12-13T09:04:23 《巫师4》在2026年游戏大奖期间开放了商品页面。开发团队确认，页面上线不到24小时，游戏",
-      "score_breakdown": {
-        "热度": 2,
-        "深度": 1,
-        "时效": 1,
-        "共鸣": 2,
-        "适配": 3
-      }
-    },
-    {
       "rank": 5,
-      "title": "《堕落之主2》中国预购量暴涨6倍：全程中文配音正在成为类魂游戏的新竞争力",
-      "score": 8,
-      "reason": "《堕落之主2》属于玩家熟悉的类魂IP，且开发商CEO公开点名中国预购量增长6倍并用中文致谢，命中知名品类与明确数据两个传播信号，热度1分。新闻主要提供区域预购数据和版本策略，虽能延伸到本地化商业逻辑，但缺少更完整的行业对比，深度1分。数据来自预购开启后的最新进展，时效1分。中国玩家预购量、全程中文配音、国区价格与终极版选择都直接触及本地玩家权益和消费决策，共鸣2分。题材很适合从中国市场价值、中文配音成本与类魂游戏本地化竞争展开，适配3分。",
+      "title": "一款3A游戏烧掉2亿美元还不够：PlayStation警告行业必须控制规模，AI真能救场吗",
+      "score": 9,
+      "reason": "消息涉及PlayStation Studios首席技术官，并明确提到部分3A项目预算达到2亿美元以上，头部厂商和具体数据使热度达到1分。高成本开发、失败风险、项目规模控制与AI提效同时命中行业趋势和结构性问题，深度2分；官方活动发言与明确预算数据提供可靠佐证，额外加1分。事件为24小时内的新表态，时效1分；它能直接展开为3A工业化、裁员风险、AI生产力和玩家内容预期的深度稿件，适配3分。",
       "angles": [
-        "中国预购量为何能成为《堕落之主2》的关键增长引擎",
-        "全程中文配音对海外动作RPG进入中国市场的意义",
-        "玩家愿意购买终极版，是否说明类魂用户的消费逻辑正在变化"
+        "2亿美元预算如何改变3A游戏的开发与发行逻辑",
+        "当一款大作失败可能拖垮工作室，开放世界还会继续无限膨胀吗",
+        "AI究竟能降低哪些成本，又可能制造哪些新的开发风险"
       ],
-      "source_link": "https://www.ithome.com/1/041/257.htm",
-      "source_text": "类魂游戏《堕落之主 2》预购冲到 Steam 国区热销榜前 40，开发商感谢中国玩家\nIT之家 12 月 13 日消息，类魂游戏《堕落之主 2》近日开始预购。开发商 CI Games 如今确认，本作预",
+      "source_link": "https://www.3dmgame.com/news/202612/3963191.html",
+      "source_text": "PlayStation技术总监称部分3A项目预算达2亿美元 建议控规模用AI\n2026-12-14T15:05:38 PlayStation Studios首席技术官Luis Villegas在Glo",
       "score_breakdown": {
         "热度": 1,
-        "深度": 1,
+        "深度": 2,
         "时效": 1,
-        "共鸣": 2,
+        "共鸣": 1,
         "适配": 3
       }
     }
