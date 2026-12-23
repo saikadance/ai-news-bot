@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:55:52.077134+00:00",
+  "generated_at": "2026-12-23T11:03:39.374278+00:00",
   "lookback_hours": 24,
   "limit": 30,
   "summary": {
@@ -7,12 +7,12 @@
     "good": 28,
     "partial": 0,
     "none": 2,
-    "elapsed_seconds": 6.23
+    "elapsed_seconds": 2.94
   },
   "items": [
     {
-      "url": "https://www.gamersky.com/news/202612/2277094.shtml",
-      "title": "复联5粉丝口碑极佳！别信媒体差评 挺好看的",
+      "url": "https://www.gamersky.com/news/202612/2278449.shtml",
+      "title": "《复联5》三大英雄或彻底死透了！官方暗示回不来了",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -33,8 +33,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277767.shtml",
-      "title": "如龙组新作PS评分不如《大圣归来》！玩家都看傻了",
+      "url": "https://www.gamersky.com/news/202612/2278562.shtml",
+      "title": "《弹丸论破2RE》新预告！定档1月14日 全新完整剧情",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -55,8 +55,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277575.shtml",
-      "title": "张雪峰安葬仪式现场 妈妈送别儿子说来生还做母子",
+      "url": "https://www.gamersky.com/news/202612/2278551.shtml",
+      "title": "索尼出售总部大楼！玩家：实体没了 数字版大楼呢？",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -77,8 +77,30 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277685.shtml",
-      "title": "如龙《异于天堂》质量太烂！日本玩家盼名越稔洋回归",
+      "url": "https://www.gamersky.com/news/202612/2278442.shtml",
+      "title": "《复联5》斯坦·李彩蛋曝光！藏得太深漫威粉都难发现",
+      "source": "游民星空",
+      "host": "gamersky.com",
+      "metrics": {
+        "views": 2026,
+        "comments": 0,
+        "shares": 5,
+        "likes": 6,
+        "favorites": null
+      },
+      "confidence": "good",
+      "method": "direct_html_generic",
+      "evidence": [
+        "views: view/2026",
+        "comments: Comment').offset().top},0",
+        "shares: 分享了这一彩蛋，并配文写道：“有人发现了《复仇者联盟5",
+        "likes: like\"> <div> <div class=\"l6"
+      ],
+      "error": ""
+    },
+    {
+      "url": "https://www.gamersky.com/news/202612/2278512.shtml",
+      "title": "iPhone Duo 2遭曝光!外观巨变!概念首曝",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -99,8 +121,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277434.shtml",
-      "title": "网红白虎宫百万事件反转！本以为被敲诈 结果无证养虎",
+      "url": "https://www.gamersky.com/news/202612/2278547.shtml",
+      "title": "《古墓丽影》劳拉新实机表情火了！玩家：杀人狂来了",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -121,8 +143,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277639.shtml",
-      "title": "狗头萝莉回应“靠身材赚钱”质疑 称只赚合法收入",
+      "url": "https://www.gamersky.com/news/202612/2278240.shtml",
+      "title": "电影传奇东木突然离世!40部导演长片10部豆瓣8分以上",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -143,8 +165,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277501.shtml",
-      "title": "国产大作发布巨大优化！PC端容量暴减20GB",
+      "url": "https://www.gamersky.com/news/202612/2278541.shtml",
+      "title": "数字版打折太狠！PS玩家直呼实体党快坚持不下去了",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -165,8 +187,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277883.shtml",
-      "title": "不肝不氪，随时来一局：Steam冬促9款策略游戏，夯爆了！",
+      "url": "https://www.gamersky.com/news/202612/2278670.shtml",
+      "title": "森林版致命公司！4人组队搜刮逃生，怪物满地跑《森林逃生：末班列车》",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -187,8 +209,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277853.shtml",
-      "title": "重装机甲登场！星际RTS《零度空间》合作战役·新势力参战！",
+      "url": "https://www.gamersky.com/news/202612/2278604.shtml",
+      "title": "《影之刃零》音乐会重磅官宣！2027年三城巡演",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -209,8 +231,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277644.shtml",
-      "title": "曝索尼PSP 3续航最长10小时！玩大作仅2小时",
+      "url": "https://www.gamersky.com/news/202612/2278382.shtml",
+      "title": "蔡磊团队渐冻症药物完成Ⅰ期临床 受试者：明显改善",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -231,8 +253,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277686.shtml",
-      "title": "《最后生还者1》玩了16小时就卸载！能不能玩2代？",
+      "url": "https://www.gamersky.com/news/202612/2278429.shtml",
+      "title": "《生化危机9》DLC预购开启！Steam国区仅50元",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -253,8 +275,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277663.shtml",
-      "title": "托比蜘蛛侠新战衣《复联5》帅炸!催更失眠组搬进游戏",
+      "url": "https://www.gamersky.com/news/202612/2278473.shtml",
+      "title": "《生化危机9：安魂曲》DLC PS5版仅75港币！大量新截图公布",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -275,8 +297,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277563.shtml",
-      "title": "曝神作FF10或全面重制！模仿FF7重生 能接受吗？",
+      "url": "https://www.gamersky.com/news/202612/2277948.shtml",
+      "title": "《塞尔达传说》真人电影加侬多夫被喷！爆改路人大叔",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -297,8 +319,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277665.shtml",
-      "title": "TGA遭喷歧视亚洲游戏！众多日本顶级佳作均陪跑",
+      "url": "https://www.gamersky.com/news/202612/2275516.shtml",
+      "title": "PS6定价逼近高端PC？索尼定价多少你才愿意买？",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -319,8 +341,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277459.shtml",
-      "title": "《复联5》观众怒到退票！漫威光速滑跪 改主意了",
+      "url": "https://www.gamersky.com/news/202612/2278362.shtml",
+      "title": "刘强东在俞浩身上看到自己的影子：称俞浩是我兄弟",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -341,8 +363,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277470.shtml",
-      "title": "昔日好莱坞童星疑路边吸非法化学品！前几年街头裸奔",
+      "url": "https://www.gamersky.com/news/202612/2278439.shtml",
+      "title": "宫崎英高新作限定新机预购开启！约2605元 颜值惊艳",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -363,8 +385,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277605.shtml",
-      "title": "曝《消逝的光芒3》筹备中！夜魔迎来超级进化",
+      "url": "https://www.gamersky.com/news/202612/2278395.shtml",
+      "title": "《洛奇英雄传》曝光新预告",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -385,8 +407,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277005.shtml",
-      "title": "复联5演员都绷不住了！集体吐槽电影制作乱套",
+      "url": "https://www.gamersky.com/news/202612/2278378.shtml",
+      "title": "逆天！可口可乐官方包",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -407,8 +429,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277358.shtml",
-      "title": "贾玲减重100斤后曾透露：每天吃20克油5克盐",
+      "url": "https://www.gamersky.com/news/202612/2278251.shtml",
+      "title": "PS5又惨遭越狱破解！功能又升级了",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -429,8 +451,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277029.shtml",
-      "title": "曝索尼新掌机或配备双层OLED屏！支持120Hz",
+      "url": "https://www.gamersky.com/news/202612/2278076.shtml",
+      "title": "苹果罕见一幕！韩国官网公开App Store违法行为：强制支付、区别抽成",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -451,8 +473,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277326.shtml",
-      "title": "卡普空发文！《龙之信条2》联动活动进行中",
+      "url": "https://www.gamersky.com/news/202612/2278332.shtml",
+      "title": "蝙蝠战车来了！极氪联名蝙蝠侠 明天预售明年1月上市",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -473,8 +495,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277031.shtml",
-      "title": "丹尼尔拒演《哈利·波特》：",
+      "url": "https://www.gamersky.com/news/202612/2278067.shtml",
+      "title": "索尼任天堂世纪大",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -495,8 +517,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277508.shtml",
-      "title": "IGN满分《火焰纹章：万缕千丝》全收集需200小时！玩3个月难通关",
+      "url": "https://www.gamersky.com/news/202612/2278045.shtml",
+      "title": "男子早上5点闹钟吵醒邻居！被罚1000元或坐牢两天",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -517,31 +539,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277033.shtml",
-      "title": "断网玩《给他爱6》30天!PS5突然警告：还能玩15分钟",
-      "source": "游民星空",
-      "host": "gamersky.com",
-      "metrics": {
-        "views": 2026,
-        "comments": 0,
-        "shares": 2,
-        "likes": 6,
-        "favorites": 200
-      },
-      "confidence": "good",
-      "method": "direct_html_generic",
-      "evidence": [
-        "views: view/2026",
-        "comments: Comment').offset().top},0",
-        "shares: sharebuttonbox\" data-tag=\"share_2",
-        "likes: like\"> <div> <div class=\"l6",
-        "favorites: 收藏版概念图\" width=\"200"
-      ],
-      "error": ""
-    },
-    {
-      "url": "https://www.gamersky.com/news/202612/2277214.shtml",
-      "title": "甲亢哥日本直播崩溃吐槽！处处被禁拍 场面冷清",
+      "url": "https://www.gamersky.com/news/202612/2262663.shtml",
+      "title": "女粉对《影之刃零》男主喊",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -562,30 +561,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2277770.shtml",
-      "title": "菲比糯糯神级二创B站全站第一！UP主自曝花1500元",
-      "source": "游民星空",
-      "host": "gamersky.com",
-      "metrics": {
-        "views": 2026,
-        "comments": 0,
-        "shares": 13000,
-        "likes": 6,
-        "favorites": null
-      },
-      "confidence": "good",
-      "method": "direct_html_generic",
-      "evidence": [
-        "views: view/2026",
-        "comments: Comment').offset().top},0",
-        "shares: 分享的风格化词缀，其余内容基本由自己手动编写，提示词总量达到约1.3万",
-        "likes: like\"> <div> <div class=\"l6"
-      ],
-      "error": ""
-    },
-    {
-      "url": "https://www.gamersky.com/news/202612/2277357.shtml",
-      "title": "贾玲沈腾终于合体！导演发文谈回归《王牌对王牌》",
+      "url": "https://www.gamersky.com/news/202612/2278057.shtml",
+      "title": "巨石强森新片《勇敢者游戏3：失控世界》翻车！IGN仅打5分：过于繁杂",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -606,12 +583,34 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2274274.shtml",
-      "title": "《巫师4》想让玩家忘掉快速旅行 取经《大镖客2》！",
+      "url": "https://www.gamersky.com/news/202612/2278392.shtml",
+      "title": "《古墓丽影》新10分钟实机公布！全新关卡首曝",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
-        "views": 2024,
+        "views": 2025,
+        "comments": 0,
+        "shares": 10,
+        "likes": 6,
+        "favorites": null
+      },
+      "confidence": "good",
+      "method": "direct_html_generic",
+      "evidence": [
+        "views: view/2025",
+        "comments: Comment').offset().top},0",
+        "shares: 分享了一段《古墓丽影：亚特兰蒂斯遗迹》的全新实机演示视频，时长约10",
+        "likes: like\"> <div> <div class=\"l6"
+      ],
+      "error": ""
+    },
+    {
+      "url": "https://www.gamersky.com/news/202612/2278377.shtml",
+      "title": "白金工作室《Project G.G.》暂停开发!公布六年后停摆",
+      "source": "游民星空",
+      "host": "gamersky.com",
+      "metrics": {
+        "views": 2022,
         "comments": 0,
         "shares": 2,
         "likes": 6,
@@ -620,7 +619,7 @@
       "confidence": "good",
       "method": "direct_html_generic",
       "evidence": [
-        "views: view/2024",
+        "views: view/2022",
         "comments: Comment').offset().top},0",
         "shares: sharebuttonbox\" data-tag=\"share_2",
         "likes: like\"> <div> <div class=\"l6"
@@ -628,8 +627,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2275988.shtml",
-      "title": "《给他爱6》最神人的清据点方法分享 还不引来警察",
+      "url": "https://www.gamersky.com/news/202612/2277517.shtml",
+      "title": "《给他爱6》杰森一直那么谨慎 怎么突然肯接马蒂亚的活了？",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
@@ -645,8 +644,8 @@
       "error": ""
     },
     {
-      "url": "https://www.gamersky.com/news/202612/2276090.shtml",
-      "title": "说真的 这么大个箱子当初我的大脑是怎么忽略的？",
+      "url": "https://www.gamersky.com/news/202612/2278296.shtml",
+      "title": "《给他爱6》警察出警太能编瞎话了 还会谎称自己被爆头",
       "source": "游民星空",
       "host": "gamersky.com",
       "metrics": {
