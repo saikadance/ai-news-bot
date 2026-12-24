@@ -1,21 +1,21 @@
 {
-  "cached_at": "2026-12-23T11:03:26.117210+00:00",
+  "cached_at": "2026-12-24T11:03:36.464568+00:00",
   "items": [
     {
       "rank": 1,
-      "title": "《塞尔达传说》真人电影首支预告来了：任天堂能否把游戏的想象力搬上大银幕？",
+      "title": "Roblox被美国FTC起诉：儿童安全失守，游戏平台的“保护机制”还能信吗？",
       "score": 9,
-      "reason": "涉及任天堂与《塞尔达传说》这一头部IP，且IGN、GameSpot、Eurogamer、4Gamer等多家媒体同步报道，命中知名IP与多媒体报道信号→热度2分。预告公开属于24小时内重大新进展→时效1分；真人化改编会直接触及玩家对林克是否开口、画面风格、经典元素还原度的期待与争议→共鸣2分。素材包含预告、演员、取景和游戏元素分析，适合从任天堂影视化战略与改编难点展开独立报道→适配3分。",
+      "reason": "涉及Roblox这一头部游戏平台，并包含监管机构起诉、儿童网络安全与隐私争议等传播性信号→热度2分；案件涉及平台责任、未成年人保护和商业合规等结构性问题→深度2分。事件为24小时内的重大新进展→时效1分；直接触及未成年人安全和玩家权益，并形成玩家、家长与厂商之间的责任冲突→共鸣2分。具备法律、商业模式和平台治理等多个独立写作角度→适配3分，但当前列表主要为单一媒体信源，扣1分。",
       "angles": [
-        "逐帧拆解预告：哪些场景和角色来自《旷野之息》与《王国之泪》",
-        "任天堂为何选择真人电影，以及《塞尔达》改编相比《超级马力欧》的难点",
-        "林克是否应该开口：游戏沉默主角搬上电影后的叙事取舍"
+        "Roblox的未成年人保护功能为何会成为监管指控对象",
+        "游戏平台究竟应为玩家社交行为承担多大责任",
+        "从Roblox案件看全球游戏行业的儿童隐私合规趋势"
       ],
-      "source_link": "https://www.4gamer.net/games/015/G101542/20261222058/",
-      "source_text": "実写映画「ゼルダの伝説」，初のトレイラーを公開。日本での劇場公開日は予定より1日早い2027年4月29日に\n任天堂は本日（2026年12月22日），実写映画「ゼルダの伝説」のトレイラーを初公開した。本",
+      "source_link": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
+      "source_text": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation\nThe ",
       "score_breakdown": {
         "热度": 2,
-        "深度": 1,
+        "深度": 2,
         "时效": 1,
         "共鸣": 2,
         "适配": 3
@@ -23,16 +23,16 @@
     },
     {
       "rank": 2,
-      "title": "FTC正式起诉Roblox：儿童安全承诺为何变成平台增长的代价？",
+      "title": "AI开始污染Steam创意工坊：恶意Mod泛滥，Valve的开放生态还能撑多久？",
       "score": 9,
-      "reason": "Roblox是全球知名游戏平台，且PC Gamer与Polygon等多家媒体报道美国联邦贸易委员会起诉事件，并包含平台与监管机构的冲突信号→热度2分。案件涉及儿童安全、平台责任与商业模式，是典型的结构性监管事件，同时触及玩家家庭和未成年用户的核心权益→深度2分、共鸣2分。事件为当日公开的重大法律进展→时效1分；具备监管文件、平台规则、未成年人保护和商业激励等素材，但需要结合更多官方材料完成深挖，因此适配2分。",
+      "reason": "事件涉及Steam生态、Valve以及《土豆兄弟》，同时出现AI生成恶意Mod、恶意软件和创意工坊暂停等争议→热度2分；它不仅是单款游戏事故，还触及UGC平台审核、Mod生态安全与生成式AI降低恶意内容制作门槛等行业问题→深度2分。Steam创意工坊被暂停投稿属于24小时内的新进展→时效1分；恶意DLL和外部服务器连接直接威胁玩家设备与账号安全→共鸣2分。已有PC Gamer与3DM等多家媒体报道，具备平台治理与玩家安全的分析空间，但事件核心仍集中于单款游戏，适配记2分。",
       "angles": [
-        "FTC指控具体针对哪些设计：聊天、推荐、举报还是年龄验证",
-        "Roblox的用户增长与儿童安全之间是否存在结构性矛盾",
-        "游戏平台应承担多大程度的内容审核和未成年人保护责任"
+        "AI如何让恶意Mod的制作和伪装成本大幅下降",
+        "Steam创意工坊开放审核模式是否已经过时",
+        "Mod自由、平台责任与玩家设备安全之间如何平衡"
       ],
-      "source_link": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
-      "source_text": "FTC sues Roblox over 'empty promises' about child safety\nThe latest headache for Roblox and CEO Davi",
+      "source_link": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+      "source_text": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for",
       "score_breakdown": {
         "热度": 2,
         "深度": 2,
@@ -43,36 +43,36 @@
     },
     {
       "rank": 3,
-      "title": "xQc直播用AI复刻独立游戏：为什么越来越多开发者不敢公开试玩版？",
+      "title": "Epic一边用AI做游戏，一边封禁AI玩家：游戏公司究竟想要怎样的人工智能？",
       "score": 9,
-      "reason": "事件涉及头部主播xQc，并由PC Gamer、IGN、Kotaku等多家媒体跟进，且包含主播与独立开发者之间的明显争议→热度2分。直播过程属于一手公开信息，同时事件折射生成式AI对独立游戏创意、试玩Demo和知识产权保护的行业影响→深度2分。新闻在24小时内持续发酵，且直接触及独立开发者的生存与玩家获取Demo的权益→时效1分、共鸣2分。事件素材充足，但已有较多媒体报道，原创空间主要集中在制度与平台责任分析→适配2分。",
+      "reason": "涉及Epic这一头部厂商，并形成“厂商使用AI、玩家使用AI却可能被封禁”的明显冲突→热度2分；事件可延展至游戏生产方式、反作弊、AI代理人与平台规则等行业趋势→深度2分。报道聚焦OpenAI工具测试等当下新进展→时效1分；直接涉及玩家账号处罚、游戏公平性和厂商规则是否双重标准→共鸣2分。标题冲突鲜明，适合从技术治理、商业利益和玩家公平感切入成稿→适配3分；由于当前主要为单一媒体报道，扣1分。",
       "angles": [
-        "公开Demo是否正在变成独立开发者的风险：展示创意与保护创意的两难",
-        "AI复刻游戏究竟是合理实验、模仿还是对创作者权益的侵犯",
-        "直播平台、主播与AI工具公司应如何处理类似争议"
+        "Epic为何允许AI进入生产环节，却排斥AI进入玩家端",
+        "AI代打与传统外挂的边界应该如何定义",
+        "当厂商掌握AI工具时，玩家是否也应拥有同等的技术权利"
       ],
-      "source_link": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/",
-      "source_text": "xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer rel",
+      "source_link": "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
+      "source_text": "Epic Is Using AI To Make Games But Will Ban Players Who Use AI To Play Fortnite\nA new OpenAI tool is",
       "score_breakdown": {
         "热度": 2,
         "深度": 2,
         "时效": 1,
         "共鸣": 2,
-        "适配": 2
+        "适配": 3
       }
     },
     {
       "rank": 4,
-      "title": "公布六年后暂停开发：《Project G.G.》为何成了白金工作室开发模式的警报？",
+      "title": "任天堂正式加强AI图像识别布局：收购PUX背后，Switch时代的技术版图正在改变",
       "score": 9,
-      "reason": "事件涉及白金工作室与神谷英树这一知名开发团队和制作人，且Eurogamer、3DM、IT之家、游民星空等多家媒体同步报道→热度2分。项目暂停并非普通延期，而是白金工作室公开反思大型项目开发方式、反复重做与团队能力边界，具备开发内幕和行业结构性价值→深度2分。官方内部座谈会于当日披露项目状态→时效1分；虽然玩家会对神谷英树离开及六年悬而未决的项目感到遗憾，但情绪共鸣主要集中在核心玩家群体→共鸣1分。官方解释、项目历史与制作团队变动均可支撑独立深度稿→适配3分。",
+      "reason": "涉及任天堂，并有4Gamer、3DM、游民星空等多家媒体围绕PUX子公司化和持股提升进行报道→热度2分；这是一项明确的资本与技术布局，涉及图像识别、AI能力、自研技术和任天堂未来硬件生态→深度2分。任天堂于12月24日公布交易计划→时效1分。虽然不会立即改变玩家价格或内容权益，但可能影响未来主机交互、识别功能和第一方产品体验→共鸣1分。官方持股比例、交易金额和PUX过往技术合作均提供了充分素材，可从任天堂“低调补强技术栈”的角度独立成稿→适配3分。",
       "angles": [
-        "从“只要好玩就推倒重来”到规模化开发：白金工作室的转型困境",
-        "神谷英树离职后，《Project G.G.》为何长期失去推进动力",
-        "日本中型开发商自研新IP时，创作自由与项目管理如何平衡"
+        "任天堂为何选择增持长期技术合作伙伴PUX",
+        "PUX的图像识别能力可能如何服务下一代硬件与游戏",
+        "任天堂的AI路线为何更偏向幕后技术而非生成内容"
       ],
-      "source_link": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
-      "source_text": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the s",
+      "source_link": "https://www.3dmgame.com/news/202612/3964138.html",
+      "source_text": "曾为3DS和Wii U提供技术支持 任天堂拟增持PUX至70%\n2026-12-24T16:46:08 任天堂12月24日宣布，计划斥资2.1亿日元收购モルフォ持有的PUX股份，将持股比例从49.22",
       "score_breakdown": {
         "热度": 2,
         "深度": 2,
@@ -83,22 +83,22 @@
     },
     {
       "rank": 5,
-      "title": "PlayStation发圣诞怀旧帖却被玩家围攻：实体游戏真的正在告别舞台吗？",
+      "title": "xQc直播用AI克隆独立游戏：当“玩梗”越过版权和创作者权益的边界",
       "score": 9,
-      "reason": "事件涉及PlayStation这一头部平台，且Eurogamer与PC Gamer等多家媒体报道官方社交账号删除帖文，形成厂商与玩家之间的舆论冲突→热度2分。争议背后是索尼实体光盘生产变化与数字化战略转向，能够延展到发行渠道、收藏价值和平台控制权等行业问题→深度2分。官方帖文删除属于当日新进展→时效1分；事件直接触及玩家购买方式、游戏所有权和实体收藏情怀→共鸣2分。适合写成观点稿，但需要补充索尼硬件与发行策略数据，独立性素材略有限→适配2分。",
+      "reason": "涉及头部主播xQc，并由IGN、Eurogamer、游研社等多家媒体持续报道，同时包含直播AI克隆、独立开发者抗议和主播反击等冲突信号→热度2分。事件主要属于个案争议，但能延伸至AI复制、独立开发者权益和直播平台责任等新问题→深度1分。争议仍在24小时内持续发酵→时效1分；直接触及游戏版权、开发者劳动成果以及大主播与小开发者之间的权力不对等→共鸣2分。素材来源丰富，既有当事人回应也有行业讨论，适合从“AI整活是否需要边界”切入→适配3分。",
       "angles": [
-        "一条圣诞帖为何引爆玩家：PlayStation的品牌叙事与产品现实发生冲突",
-        "实体光盘减少后，玩家买到的究竟是游戏所有权还是使用许可",
-        "数字版折扣、实体收藏与平台控制权之间的新消费矛盾"
+        "AI克隆一款游戏究竟是在学习、模仿还是侵权",
+        "头部主播的直播影响力是否放大了对独立开发者的伤害",
+        "生成式AI时代，独立游戏如何保护自己的创意和作品"
       ],
-      "source_link": "https://www.pcgamer.com/gaming-industry/playstation-socials-delete-nostalgic-christmas-post-after-its-pointed-out-the-incoming-no-disk-mandate-has-killed-that-experience-for-good/",
-      "source_text": "PlayStation socials delete nostalgic Christmas post after it's pointed out the incoming no-disk mand",
+      "source_link": "https://www.ign.com/articles/streamer-xqc-defends-ripping-off-indie-game-with-ai",
+      "source_text": "Streamer xQc Hits Out at Solo Dev Who Complained About AI Clone\nYesterday, IGN spoke to the 25-year-",
       "score_breakdown": {
         "热度": 2,
-        "深度": 2,
+        "深度": 1,
         "时效": 1,
         "共鸣": 2,
-        "适配": 2
+        "适配": 3
       }
     }
   ]
